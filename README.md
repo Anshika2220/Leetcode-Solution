@@ -169,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Anshika2220/Leetcode-Solution/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Anshika2220/Leetcode-Solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Anshika2220/Leetcode-Solution/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1992-find-all-groups-of-farmland](https://github.com/Anshika2220/Leetcode-Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Anshika2220/Leetcode-Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/Anshika2220/Leetcode-Solution/tree/master/2256-minimum-average-difference) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Anshika2220/Leetcode-Solution/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/Anshika2220/Leetcode-Solution/tree/master/0145-binary-tree-postorder-traversal) |
 | [1202-smallest-string-with-swaps](https://github.com/Anshika2220/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Anshika2220/Leetcode-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/Anshika2220/Leetcode-Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2685-count-the-number-of-complete-components](https://github.com/Anshika2220/Leetcode-Solution/tree/master/2685-count-the-number-of-complete-components) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Anshika2220/Leetcode-Solution/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Anshika2220/Leetcode-Solution/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/Anshika2220/Leetcode-Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Anshika2220/Leetcode-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/Anshika2220/Leetcode-Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2685-count-the-number-of-complete-components](https://github.com/Anshika2220/Leetcode-Solution/tree/master/2685-count-the-number-of-complete-components) |
 ## Binary Tree
 |  |
@@ -308,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Anshika2220/Leetcode-Solution/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Anshika2220/Leetcode-Solution/tree/master/0074-search-a-2d-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/Anshika2220/Leetcode-Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Anshika2220/Leetcode-Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3665-twisted-mirror-path-count](https://github.com/Anshika2220/Leetcode-Solution/tree/master/3665-twisted-mirror-path-count) |
 ## Quicksort
